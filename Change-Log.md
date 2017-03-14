@@ -1,3 +1,6 @@
+## [v2.26.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.25.1)
+* Conversation sorting and pagination for workspaces, intents, and examples
+
 ### [v2.25.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.25.1)
 * Natural Language Understanding: fixed credentials pulling from bluemix
 
