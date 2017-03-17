@@ -1,5 +1,5 @@
 ### [v2.26.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.26.1)
-* Correct name of `events` parameter in STT async reconize.
+* Correct name of `events` parameter in STT async recognize.
 
 ## [v2.26.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.26.0)
 * Conversation sorting and pagination for workspaces, intents, and examples
