@@ -1,3 +1,6 @@
+## [v2.27.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.0)
+* Add support for Conversation Counter Examples API
+
 ### [v2.26.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.26.1)
 * Correct name of `events` parameter in STT async recognize.
 
