@@ -1,3 +1,6 @@
+## [v2.27.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.1)
+* Fixed issue when creating STT Async recognize job with multiple callback events ([#415](https://github.com/watson-developer-cloud/node-sdk/issues/415))
+
 ## [v2.27.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.0)
 * Add support for Conversation Counter Examples API
 
