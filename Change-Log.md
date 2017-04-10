@@ -1,3 +1,11 @@
+## [v2.28.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.1)
+* Fixed Visual Recognition credentials in dedicated environments ([#436](https://github.com/watson-developer-cloud/node-sdk/issues/426))
+
+## [v2.28.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.0)
+* bumped vcap_services library version
+* Fixed bug with STT async recognition & multiple callback events
+* Moved changelog to wiki
+
 ## [v2.27.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.1)
 * Fixed issue when creating STT Async recognize job with multiple callback events ([#415](https://github.com/watson-developer-cloud/node-sdk/issues/415))
 
