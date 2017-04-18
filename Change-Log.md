@@ -1,7 +1,11 @@
-## [v2.28.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.1)
+## [v2.29.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.29.0)
+* Added tone_chat endpoint for Tone Analyzer
+* Added support for WebM and Ogg/Vorbis formats to Speech to Text
+
+## [v2.28.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.28.1)
 * Fixed Visual Recognition credentials in dedicated environments ([#436](https://github.com/watson-developer-cloud/node-sdk/issues/426))
 
-## [v2.28.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.0)
+## [v2.28.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.28.0)
 * bumped vcap_services library version
 * Fixed bug with STT async recognition & multiple callback events
 * Moved changelog to wiki
