@@ -1,3 +1,7 @@
+## [v2.30.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.0)
+* Added support for Conversation entities (w/ values and synonyms) and logs
+* Added support for updating Discovery environments
+
 ## [v2.29.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.29.0)
 * Added tone_chat endpoint for Tone Analyzer
 * Added support for WebM and Ogg/Vorbis formats to Speech to Text
