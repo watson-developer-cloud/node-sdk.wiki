@@ -1,3 +1,11 @@
+## [v2.31.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.1)
+* Added VisualRecognitionV3.VERSION_DATE_2016_05_20 constant
+
+## [v2.31.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.31.0)
+* Added support for sort param on DiscoveryV1.query() ([#446](https://github.com/watson-developer-cloud/node-sdk/pull/446))
+* Added DiscoveryV1.VERSION_DATE_2017_04_27
+* Made utterances a top-level param for ToneAnalyzerV3.tone_chat() ([#439](https://github.com/watson-developer-cloud/node-sdk/pull/439)
+
 ## [v2.30.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.0)
 * Added support for Conversation entities (w/ values and synonyms) and logs
 * Added support for updating Discovery environments
