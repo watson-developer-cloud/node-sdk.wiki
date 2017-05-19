@@ -1,3 +1,6 @@
+## [v2.31.2](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.1)
+* Bumped `solr-client` dependency to latest version
+
 ## [v2.31.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.1)
 * Added VisualRecognitionV3.VERSION_DATE_2016_05_20 constant
 
