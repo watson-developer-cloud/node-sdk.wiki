@@ -1,3 +1,6 @@
+## [v2.32.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.32.1)
+* Discovery: fix createEnv with size 0
+
 ## [v2.32.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.32.0)
 * Add natural_language_query and passages parameters to Discovery.query()
 * Fix collection name param for Discovery.createCollection ([#https://github.com/watson-developer-cloud/node-sdk/issues/457](https://github.com/watson-developer-cloud/node-sdk/issues/457))
