@@ -2,17 +2,17 @@
 * Added support for `fuzzy_match` param in Conversation entities methods
 * Added support for JSON metadata when adding documents to Discovery [#474](https://github.com/watson-developer-cloud/node-sdk/issues/474)
 
-## [v2.32.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.32.1)
+### [v2.32.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.32.1)
 * Discovery: fix createEnv with size 0
 
 ## [v2.32.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.32.0)
 * Add natural_language_query and passages parameters to Discovery.query()
 * Fix collection name param for Discovery.createCollection ([#https://github.com/watson-developer-cloud/node-sdk/issues/457](https://github.com/watson-developer-cloud/node-sdk/issues/457))
 
-## [v2.31.2](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.1)
+### [v2.31.2](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.1)
 * Bumped `solr-client` dependency to latest version
 
-## [v2.31.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.1)
+### [v2.31.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.30.1)
 * Added VisualRecognitionV3.VERSION_DATE_2016_05_20 constant
 
 ## [v2.31.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.31.0)
@@ -28,7 +28,7 @@
 * Added tone_chat endpoint for Tone Analyzer
 * Added support for WebM and Ogg/Vorbis formats to Speech to Text
 
-## [v2.28.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.28.1)
+### [v2.28.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.28.1)
 * Fixed Visual Recognition credentials in dedicated environments ([#436](https://github.com/watson-developer-cloud/node-sdk/issues/426))
 
 ## [v2.28.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.28.0)
@@ -36,7 +36,7 @@
 * Fixed bug with STT async recognition & multiple callback events
 * Moved changelog to wiki
 
-## [v2.27.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.1)
+### [v2.27.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.1)
 * Fixed issue when creating STT Async recognize job with multiple callback events ([#415](https://github.com/watson-developer-cloud/node-sdk/issues/415))
 
 ## [v2.27.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.27.0)
