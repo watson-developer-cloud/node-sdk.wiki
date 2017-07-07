@@ -1,3 +1,7 @@
+## [v2.34.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.34.0)
+* Added `addJsonDocument` to Discovery to make uploading in-memory JSON structures easier
+* Fixed bug in `Discovery.addDocument()` that prevented setting custom filenames [#474](https://github.com/watson-developer-cloud/node-sdk/issues/474)
+
 ## [v2.33.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.33.0)
 * Added support for `fuzzy_match` param in Conversation entities methods
 * Added support for JSON metadata when adding documents to Discovery [#474](https://github.com/watson-developer-cloud/node-sdk/issues/474)
