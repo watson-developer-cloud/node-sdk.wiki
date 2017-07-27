@@ -1,3 +1,9 @@
+## [v2.37.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.37.0)
+* `ToneAnalyzerV3.tone()` now accepts `language` parameter to specify `content-language` header for input.
+
+### [v2.36.1](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.36.1)
+* Improved formatting of Alchemy Language error messages
+
 ## [v2.36.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.36.0)
 * Added `ConversationV1.VERSION_DATE_2017_05_26`
 
