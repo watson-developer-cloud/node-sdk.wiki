@@ -1,3 +1,6 @@
+## [v2.35.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.35.0)
+* Added Conversation VERSION_DATE_2017_05_26
+
 ## [v2.34.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.34.0)
 * Added `DiscoveryV1.addJsonDocument()` method to make uploading in-memory JSON structures easier
 * Fixed bug in `DiscoveryV1.addDocument()` that prevented setting custom filenames [#474](https://github.com/watson-developer-cloud/node-sdk/issues/474)
