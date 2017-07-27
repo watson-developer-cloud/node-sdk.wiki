@@ -1,5 +1,8 @@
+## [v2.36.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.36.0)
+* Added `ConversationV1.VERSION_DATE_2017_05_26`
+
 ## [v2.35.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.35.0)
-* Added Conversation VERSION_DATE_2017_05_26
+* Added `DiscoveryV1.updateJsonDocument` to compliment`addJsonDocument()`
 
 ## [v2.34.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.34.0)
 * Added `DiscoveryV1.addJsonDocument()` method to make uploading in-memory JSON structures easier
