@@ -1,3 +1,6 @@
+## [v2.38.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.38.0)
+* Added support for `highlight` param in `DiscoveryV1.query()`
+
 ## [v2.37.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.37.0)
 * `ToneAnalyzerV3.tone()` now accepts `language` parameter to specify `content-language` header for input.
 
