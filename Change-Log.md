@@ -1,3 +1,37 @@
+## Version 3.0
+
+_2017-11-29_
+
+Version 3.0 introduces automatically generated service classes for several services. Several services have been deprecated. Furthermore, language has been changed from NodeJS to Typescript. File extensions have been changed from `*.js` to `*.ts`
+
+Services that are **not affected** in this release:
+
+ * Authorization
+ * Dialog
+
+Services that are **affected** in this release:
+
+ * Conversation
+ * Discovery
+ * Language Translator
+ * Natural Language Classifier
+ * Natural Language Understanding
+ * Personality Insights
+ * Text to Speech
+ * Tone Analyzer
+ * Speech to Text
+ * Visual Recognition
+
+Services that are **deprecated** in this release:
+
+ * AlchemyLanguage
+ * AlchemyDataNews
+ * Document Conversion
+ * Retrieve and Rank
+ * Tradeoff Analysitcs
+
+Upon upgrading the SDK, follow the migration guide [here](https://github.com/watson-developer-cloud/node-sdk/wiki/Migration-Guide). 
+
 ## [v2.39.0](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v2.39.0)
 * Added support for `highlight` param in `DiscoveryV1.query()`
 
