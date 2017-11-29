@@ -4,15 +4,14 @@
 
 ## Conversation
 
-
 ### Method Name Changes
  * `getIntents` renamed to `listIntents`
  * `getExamples` renamed to `listEntities`
- * getValues is now called listValues
- * getSynonyms is now called listSynonyms
- * getDialogNodes is now called listDialogNodes
- * getLogs is now called listLogs
- * getCounterExamples is now called listCounterExamples
+ * `getValues` renamed to `listValues`
+ * `getSynonyms` renamed to `listSynonyms`
+ * `getDialogNodes` renamed to `listDialogNodes`
+ * `getLogs` renamed to `listLogs`
+ * `getCounterExamples` renamed to `listCounterExamples`
 
 ### Removed Parameter Changes
 - getSynonym doesn't have the optional export parameter anymore
