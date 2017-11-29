@@ -1,6 +1,25 @@
-## Version 3.0
+# Version 3.0 Release Migration Guide
+
+This guide will highlight the major changes in the SDK and how to update your code accordingly. **All changes in this guide are breaking changes unless otherwise specified.**
+
+In this major release, several services are being generated programmatically. Furthermore, the language has changed from **NodeJS** to **TypeScript** for these services.
+
+The following services are now being generated programmatically:
+ * Conversation
+ * Discovery
+ * Language Translator
+ * Natural Language Classifier
+ * Natural Language Understanding
+ * Personality Insights
+ * Text to Speech
+ * Tone Analyzer
+ * Speech to Text
+ * Visual Recognition
 
 
+It's important to note that with so many of the services being moved to automated generation, there are many minor changes to class organization, naming, etc. **Therefore, this list is not exhaustive.** However, we hope that this new approach will result in more consistent, maintainable code going forward.
+
+# Breaking changes in specific services
 
 ## Conversation
 
@@ -12,6 +31,8 @@
  * `getDialogNodes` renamed to `listDialogNodes`
  * `getLogs` renamed to `listLogs`
  * `getCounterExamples` renamed to `listCounterExamples`
+
+### Parameter Changes
 
 ### Removed Parameter Changes
 - getSynonym doesn't have the optional export parameter anymore
