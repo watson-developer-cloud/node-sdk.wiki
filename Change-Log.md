@@ -2,7 +2,7 @@
 
 _2017-11-29_
 
-Version 3.0 introduces automatically generated service classes for several services. Several services have been deprecated. Furthermore, language has been changed from NodeJS to Typescript. File extensions have been changed from `*.js` to `*.ts`
+Version 3.0 introduces automatically generated service classes for several services. Several services have been deprecated. Furthermore, language has been changed from *NodeJS* to *TypeScript*. File extensions have been changed from `*.js` to `*.ts`
 
 Services that are **not affected** in this release:
 
