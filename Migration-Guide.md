@@ -20,7 +20,8 @@ It's important to note that with so many of the services being moved to automate
 
 ## Adapters
 
-Adapters are provided to ensure your old code will not break. These are named for example for discovery: v1.ts
+Adapters are provided to ensure your old code will not break. 
+These are named for example for discovery: v1.ts
 Generated files follow the convention v1-generated.ts
 
 These adapters should not be relied on and will not be supported for future versions and your code should be migrated to use the generated code.
@@ -143,55 +144,49 @@ These adapters should not be relied on and will not be supported for future vers
 **query**
  * parameter `collection_id` changed to `collection_ids` which is a string array
 
-## Breaking Changes in Language Translator
+## Language Translator
 
-### Method Name Changes
- * getModels renamed to listModels
+**getModels**
+ * `getModels` method renamed to `listModels`
+ * parameter `default` renamed to `default_models`
 
-### Parameter Name Changes
- * in listModels, default renamed to default_models
+**getIdentifiableLanguages**
+ *`getIdentifiableLanguages` method renamed to `listIdentifiableLanguages`
 
-## Breaking Changes in Visual Recognition
+## Natural Language Classifier
 
-### Parameter Name Changes
- * classify now encapsulates url, classifier_ids, owners and threshold as a JSON object in a parameter called parameters
- * detectFaces now encapsulates url as JSON in a parameter called parameters
+**create**
+ * `create` method renamed to `createClassifier`
+ * required parameter added `metadata`
 
-### Method Name Changes
- * retrainClassifier renamed to updateClassifier
+**status**
+ * `status` method renamed to `getClassifier`
 
-### Method Removal Changes
- * recognizeText is no longer a supported method
+**list**
+ * `list` method renamed to `listClassifiers`
 
-## Breaking Changes in Natural Language Classifier
+**remove**
+ * `remove` method renamed to `deleteClassifier`
 
-### Method Name Changes
- * create renamed to createClassifier
- * status renamed to getClassifier
- * list renamed to listClassifiers
- * remove renamed to deleteClassifier
+## Natural Language Understanding
 
-### New Parameter Changes
- * createClassifier now has a new required parameter called metadata
+**analyze**
+ * parameter `headers` removed
+ * optional parameters added `clean`, `xpath`, `fallback_to_raw`, `return_analyzed_text`, `language`, 
+`limit_text_characters`
 
+**deleteModel**
+ * parameter `headers` removed
 
-######################
-NATURAL LANGUAGE UNDERSTANDING
+## Personality Insights
 
-################
-
-## Breaking Changes in Personality Insights
-
-### Parameter Name Changes
- * in profile, the required parameters changed from either text or content_items to content
-
-### New Parameter Changes
- * in profile, content_type is now a required new parameter
-
+**profile**
+ * required parameters have changed from either `text` or `content_items` to `content`
+ * required parameter added `content_type`
 
 ## Breaking Changes in Text to Speech
 
-### Method Name Changes
+Method Name Changes
  * synthesize renamed to postSynthesize
  * voice renamed to voicesByID
  * createCustomization renamed to postCustomizations
@@ -205,23 +200,28 @@ NATURAL LANGUAGE UNDERSTANDING
  * deleteWord renamed to deleteCustomizationByIDWord
 
 
-## Breaking Changes in Tone Analyzer
+## Tone Analyzer
 
-### Method Name Changes
- * tone_chat renamed to toneChat
+**tone_chat**
+ * `tone_chat* method renamed to `toneChat`
 
-### New Parameter Changes
- * in tone, content_type is now a new required parameter
+**tone**
+ * required parameter added `content_type`
+ * required parameter `text` renamed to `tone_input`
 
-### Parameter Name Changes
- * in tone, the required parameter text renamed to tone_input
+## Speech to Text
 
-#########
+## Visual Recognition
 
-SPEECH TO TEXT
+**retrainClassifier**
+ * `retrainClassifier` method renamed to `updateClassifier`
 
-#########
+**recognizeText**
+ * **method is no longer supported**
 
-VISUAL RECOGNITION
+**classify**
+ * parameters `url`, `classifier_ids`, `owners`, and `threshold` encapsulated to new JSON object parameter `parameters`
 
-###########
+**detectFaces**
+ * parameter `url` encapsulated in JSON parameter `parameters`
+
