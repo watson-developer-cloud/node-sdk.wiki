@@ -31,7 +31,7 @@ This has been replaced with something like
   * v1.ts
   * v1-generated.ts
 
-Where v1.ts is an adapter and v1-generated.ts is the new generated code.
+Where v1.ts is an adapter and v1-generated.ts is the new generated code. After building, there will be compiled files v1.js and v1-generated.js which are the JavaScript compilations of the TypeScript files.
 
 Non generated code and helper methods are found in the `/lib` folder.
 
