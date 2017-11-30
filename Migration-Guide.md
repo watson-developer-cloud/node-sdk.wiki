@@ -44,7 +44,7 @@ Generated files follow the convention v1-generated.ts
 
 These adapters should not be relied on and will not be supported for future versions and your code should be migrated to use the generated code.
 
-# Breaking changes in specific services
+# New usage patterns in specific services
 
 ## Conversation
 
