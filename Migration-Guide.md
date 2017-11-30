@@ -229,6 +229,18 @@ Method Name Changes
 
 ## Speech to Text
 
+**createJob**
+ * `createRecognitionJob` method renamed to `createJob`
+
+**getRecognitionJobs**
+ * `getRecognitionJobs` method renamed to `checkJobs`
+
+**getRecognitionJob**
+ * `getRecognitionJob` method renamed to `checkJob`
+
+**deleteRecognitionJob**
+ * `deleteRecognitionJob` method renamed to `deleteJob`
+
 ## Visual Recognition
 
 **retrainClassifier**
