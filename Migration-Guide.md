@@ -23,13 +23,13 @@ It's important to note that with so many of the services being moved to automate
 In each specific project directory the previous structure was something like
 
 * node-sdk/discovery
-* * v1.js
+  * v1.js
 
 This has been replaced with something like
 
 * node-sdk/discovery
-* * v1.ts
-* * v1-generated.ts
+  * v1.ts
+  * v1-generated.ts
 
 Where v1.ts is an adapter and v1-generated.ts is the new generated code.
 
