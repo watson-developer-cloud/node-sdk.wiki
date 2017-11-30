@@ -167,7 +167,7 @@ These adapters should not be relied on and will not be supported for future vers
  * parameter `default` renamed to `default_models`
 
 **getIdentifiableLanguages**
- *`getIdentifiableLanguages` method renamed to `listIdentifiableLanguages`
+ * `getIdentifiableLanguages` method renamed to `listIdentifiableLanguages`
 
 ## Natural Language Classifier
 
