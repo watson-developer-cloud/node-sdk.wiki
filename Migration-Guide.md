@@ -49,32 +49,32 @@ These adapters should not be relied on and will not be supported for future vers
 ## Conversation
 
 **getIntents**
- * `getIntents` method renamed to `listIntents`
+ * `getIntents` is now `listIntents`
 
 **getDialogNode**
  * optional `export` parameter removed
 
 **getExamples**
- * `getExamples` method renamed to `listEntities`
+ * `getExamples` is now `listEntities`
 
 **getValues**
- * `getValues` method renamed to `listValues`
+ * `getValues` is now `listValues`
 
 **getSynonym**
  * optional `export` parameter removed
 
 **getSynonyms**
- * `getSynonyms` method renamed to `listSynonyms`
+ * `getSynonyms` is now `listSynonyms`
 
 **getDialogNodes**
- * `getDialogNodes` method renamed to `listDialogNodes`
+ * `getDialogNodes` is now `listDialogNodes`
  * optional `export` parameter removed
 
 **getLogs**
- * `getLogs` method renamed to `listLogs`
+ * `getLogs` is now `listLogs`
 
 **getCounterExamples**
- * `getCounterExamples` method renamed to `listCounterExamples`
+ * `getCounterExamples` is now `listCounterExamples`
 
 **updateIntent**
  * parameter `old_intent` renamed to `intent`
@@ -125,18 +125,18 @@ These adapters should not be relied on and will not be supported for future vers
 ## Discovery
 
 **getEnvironments**
- * `getEnvironments` method renamed to `listEnvironments`
+ * `getEnvironments` is now `listEnvironments`
  * parameter added `name`
 
 **getConfigurations**
- * `getConfigurations` method renamed to `listConfigurations`
+ * `getConfigurations` is now `listConfigurations`
  * parameter added `name`
 
 **getCollectionFields**
- * `getCollectionFields` method renamed to `listCollectionFields`
+ * `getCollectionFields` is now `listCollectionFields`
 
 **getCollections**
- * `getCollections` method renamed to `listCollections`
+ * `getCollections` is now `listCollections`
  * parameter added `name`
 
 **createConfiguration**
@@ -165,26 +165,26 @@ These adapters should not be relied on and will not be supported for future vers
 ## Language Translator
 
 **getModels**
- * `getModels` method renamed to `listModels`
+ * `getModels` is now `listModels`
  * parameter `default` renamed to `default_models`
 
 **getIdentifiableLanguages**
- * `getIdentifiableLanguages` method renamed to `listIdentifiableLanguages`
+ * `getIdentifiableLanguages` is now `listIdentifiableLanguages`
 
 ## Natural Language Classifier
 
 **create**
- * `create` method renamed to `createClassifier`
+ * `create` is now `createClassifier`
  * required parameter added `metadata`
 
 **status**
- * `status` method renamed to `getClassifier`
+ * `status` is now `getClassifier`
 
 **list**
- * `list` method renamed to `listClassifiers`
+ * `list` is now `listClassifiers`
 
 **remove**
- * `remove` method renamed to `deleteClassifier`
+ * `remove` is now `deleteClassifier`
 
 ## Natural Language Understanding
 
@@ -217,7 +217,7 @@ Method Name Changes
 ## Tone Analyzer
 
 **tone_chat**
- * `tone_chat` method renamed to `toneChat`
+ * `tone_chat` is now `toneChat`
 
 **tone**
  * required parameter added `content_type`
@@ -226,16 +226,16 @@ Method Name Changes
 ## Speech to Text
 
 **createJob**
- * `createRecognitionJob` method renamed to `createJob`
+ * `createRecognitionJob` is now `createJob`
 
 **getRecognitionJobs**
- * `getRecognitionJobs` method renamed to `checkJobs`
+ * `getRecognitionJobs` is now `checkJobs`
 
 **getRecognitionJob**
- * `getRecognitionJob` method renamed to `checkJob`
+ * `getRecognitionJob` is now `checkJob`
 
 **deleteRecognitionJob**
- * `deleteRecognitionJob` method renamed to `deleteJob`
+ * `deleteRecognitionJob` is now `deleteJob`
 
 **createSession**
  * parameters added `customization_id`, `acoustic_customization_id`, `customization_weight`
@@ -243,7 +243,7 @@ Method Name Changes
 ## Visual Recognition
 
 **retrainClassifier**
- * `retrainClassifier` method renamed to `updateClassifier`
+ * `retrainClassifier` is now `updateClassifier`
 
 **recognizeText**
  * **method is no longer supported**
