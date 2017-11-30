@@ -202,7 +202,7 @@ These adapters should not be relied on and will not be supported for future vers
  * required parameters have changed from either `text` or `content_items` to `content`
  * required parameter added `content_type`
 
-## Breaking Changes in Text to Speech
+## Text to Speech
 
 Method Name Changes
  * synthesize renamed to postSynthesize
