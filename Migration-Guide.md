@@ -124,6 +124,13 @@ It's important to note that with so many of the services being moved to automate
  * parameter `file` removed
  * parameters added `description`, `conversions`, `enrichments`, `normalizations`
 
+**createCollection**
+ * parameter `language_code` renamed to `language`
+
+**updateCollection**
+ * parameter `collection_name` renamed to `name`
+ * parameter `language_code` removed
+
 ### Parameter Changes
 
  * collection_id is now a string array called collection_ids in query
