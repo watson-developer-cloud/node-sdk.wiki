@@ -2,7 +2,7 @@
 
 This guide will highlight the major changes in the SDK and how to update your code accordingly. This release contains new usage patterns for a lot of service. Old usage patterns should still be functional in this release; however, in the next major release, your code will be mandated to use those new usage patterns.
 
-In this major release, several services have been generated from (Swagger)[https://swagger.io/] specifications of our services. Furthermore, the language has changed from **NodeJS** to **TypeScript** for these services. The change of language to `TypeScript` will not have an impact on `NodeJS` usage because the published public package contains `NodeJS` that is the result of transpiling the `TypeScript` code.
+In this major release, several services have been generated from (Swagger) [https://swagger.io/] specifications of our services. Furthermore, the language has changed from **NodeJS** to **TypeScript** for these services. The change of language to `TypeScript` will not have an impact on `NodeJS` usage because the published public package contains `NodeJS` that is the result of transpiling the `TypeScript` code.
 
 The following services are now being generated programmatically:
  * Conversation
