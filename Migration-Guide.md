@@ -241,6 +241,9 @@ Method Name Changes
 **deleteRecognitionJob**
  * `deleteRecognitionJob` method renamed to `deleteJob`
 
+**createSession**
+ * parameters added `customization_id`, `acoustic_customization_id`, `customization_weight`
+
 ## Visual Recognition
 
 **retrainClassifier**
