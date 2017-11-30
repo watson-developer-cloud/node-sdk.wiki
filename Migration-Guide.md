@@ -205,18 +205,14 @@ These adapters should not be relied on and will not be supported for future vers
 ## Text to Speech
 
 Method Name Changes
- * synthesize renamed to postSynthesize
- * voice renamed to voicesByID
- * createCustomization renamed to postCustomizations
- * updateCustomization renamed to postCustomizationByID
- * getCustomization renamed to getCustomizationByID
- * deleteCustomization renamed to deleteCustomizationByID
- * addWords renamed to postCustomizationByIDWords
- * addWord renamed to putCustomizationByIDWord
- * getWords renamed to getCustomizationByIDWords
- * getWord renamed to getCustomizationByIDWord
- * deleteWord renamed to deleteCustomizationByIDWord
-
+ * `voice` renamed to `getVoice`
+ * `voices` renamed to `listVoices`
+ * `pronunciation` renamed to `getPronunciation`
+ * `createCustomization` renamed to `createVoiceModel`
+ * `updateCustomization` renamed to `updateVoiceModel`
+ * `getCustomization` renamed to `getVoiceModel`
+ * `deleteCustomization` renamed to `deleteVoiceModel`
+ * `getWords` renamed to `listWords`
 
 ## Tone Analyzer
 
