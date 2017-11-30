@@ -131,9 +131,11 @@ It's important to note that with so many of the services being moved to automate
  * parameter `collection_name` renamed to `name`
  * parameter `language_code` removed
 
-### Parameter Changes
+**addDocument**
+ * parameter `metadata` renamed to `file_content_type`
 
- * collection_id is now a string array called collection_ids in query
+**query**
+ * parameter `collection_id` changed to `collection_ids` which is a string array
 
 ## Breaking Changes in Language Translator
 
