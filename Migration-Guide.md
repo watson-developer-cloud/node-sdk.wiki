@@ -219,7 +219,7 @@ Method Name Changes
 ## Tone Analyzer
 
 **tone_chat**
- * `tone_chat* method renamed to `toneChat`
+ * `tone_chat` method renamed to `toneChat`
 
 **tone**
  * required parameter added `content_type`
