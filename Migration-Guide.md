@@ -18,9 +18,25 @@ The following services are now being generated programmatically:
 
 It's important to note that with so many of the services being moved to automated generation, there are many minor changes to class organization, naming, etc. **Therefore, this list is not exhaustive.** However, we hope that this new approach will result in more consistent, maintainable code going forward.
 
+## File Name Changes
+
+In each specific project directory the previous structure was something like
+
+* node-sdk/discovery
+* * v1.js
+
+This has been replaced with something like
+
+* node-sdk/discovery
+* * v1.ts
+* * v1-generated.ts
+
+Where v1.ts is an adapter and v1-generated.ts is the new generated code.
+
 ## Adapters
 
-Adapters are provided to ensure your old code will not break. 
+Adapters are provided to ensure your old code will not break. These adapters follow the conventions of the v2 NodeSDK such as method names, parameters, etc. and call upon the generated code.
+
 These are named for example for discovery: v1.ts
 Generated files follow the convention v1-generated.ts
 
