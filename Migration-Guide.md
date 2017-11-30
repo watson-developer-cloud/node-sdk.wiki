@@ -16,8 +16,14 @@ The following services are now being generated programmatically:
  * Speech to Text
  * Visual Recognition
 
-
 It's important to note that with so many of the services being moved to automated generation, there are many minor changes to class organization, naming, etc. **Therefore, this list is not exhaustive.** However, we hope that this new approach will result in more consistent, maintainable code going forward.
+
+## Adapters
+
+Adapters are provided to ensure your old code will not break. These are named for example for discovery: v1.ts
+Generated files follow the convention v1-generated.ts
+
+These adapters should not be relied on and will not be supported for future versions and your code should be migrated to use the generated code.
 
 # Breaking changes in specific services
 
