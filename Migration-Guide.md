@@ -174,7 +174,7 @@ These adapters should not be relied on and will not be supported for future vers
 
 **getModels**
  * `getModels` is now `listModels`
- * parameter `default` renamed to `default_models`
+ * parameter `default` is now `default_models`
 
 **getIdentifiableLanguages**
  * `getIdentifiableLanguages` is now `listIdentifiableLanguages`
