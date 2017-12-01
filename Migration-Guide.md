@@ -243,17 +243,65 @@ Method Name Changes
 
 ## Speech to Text
 
-**createJob**
- * `createRecognitionJob` is now `createJob`
+**getModels**
+ * `getModels` is now `listModels`
 
-**getRecognitionJobs**
- * `getRecognitionJobs` is now `checkJobs`
+**getCustomizaition**
+ * `getCustomization` is now `getLanguageModel`
+
+**getCustomizations**
+ * `getCustomizations` is now `listLanguageModels`
+
+**getRecognizeStatus**
+ * `getRecognizeStatus` is now `getSessionStatus`
 
 **getRecognitionJob**
  * `getRecognitionJob` is now `checkJob`
 
+**getRecognitionJobs**
+ * `getRecognitionJobs` is now `checkJobs`
+
+**createRecognitionJob**
+ * `createRecognitionJob` is now `createJob`
+
 **deleteRecognitionJob**
  * `deleteRecognitionJob` is now `deleteJob`
+
+**createCustomization**
+ * `createCustomization` is now `createLanguageModel`
+ * new required parameter `content_type`
+
+**addCorpus**
+ * parameter `name` is now `corpus_name`
+ * parameter `corpus` is now `corpus_file`
+
+**getCorpus**
+ * parameter `name` is now `corpus_name`
+
+**deleteCorpus**
+ * parameter `name` is now `corpus_name`
+
+**getCorpora**
+ * `getCorpora` is now `listCorpora`
+
+**addWords**
+ * new required parameter `content_type`
+
+**addWord**
+ * parameter `word` is now `word_name`
+ * new require parameter `content_type`
+
+**getWords**
+ * `getWords` is now `listWords`
+
+**deleteWord**
+ * parameter `word` is now `word_name`
+
+**trainCustomization**
+ * `trainCustomization` is now `trainLanguageModel`
+
+**resetCustomization**
+ * `resetCustomization` is now `resetLanguageModel`
 
 **createSession**
  * parameters added `customization_id`, `acoustic_customization_id`, `customization_weight`
