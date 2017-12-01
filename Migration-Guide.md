@@ -155,16 +155,10 @@ These adapters should not be relied on and will not be supported for future vers
 **addDocument**
  * new optional parameter `file_content_type`
 
-**queryNotices**
+**New Supported Methods**
  * new supported method `queryNotices` 
-
-**federatedQueryNotices**
  * new supported method `federatedQueryNotices`
-
-**federatedQuery**
  * new supported method `federatedQuery`
-
-**trainingData**
  * new supported method `addTrainingData`
  * new supported method `createTrainingExample`
  * new supported method `deleteAllTrainingData`
