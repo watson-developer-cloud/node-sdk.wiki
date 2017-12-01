@@ -205,7 +205,7 @@ These adapters should not be relied on and will not be supported for future vers
 **deleteModel**
  * parameter `headers` removed
 
-**listModesl**
+**listModels**
  * parameter `headers` removed
 
 ## Personality Insights
