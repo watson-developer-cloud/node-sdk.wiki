@@ -212,7 +212,9 @@ These adapters should not be relied on and will not be supported for future vers
 
 **profile**
  * required parameters have changed from either `text` or `content_items` to `content`
- * required parameter added `content_type`
+ * header parameters `content_type`, `accept_language`, `content-language`are now top-level parameters
+   and no longer encapsulated in a `headers` object
+ * `content_type` is now required
 
 ## Text to Speech
 
