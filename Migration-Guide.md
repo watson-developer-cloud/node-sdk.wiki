@@ -200,6 +200,7 @@ These adapters should not be relied on and will not be supported for future vers
  * parameter `headers` removed
  * optional parameters added `clean`, `xpath`, `fallback_to_raw`, `return_analyzed_text`, `language`, 
 `limit_text_characters`
+ * `features` is now a required parameter
 
 **deleteModel**
  * parameter `headers` removed
