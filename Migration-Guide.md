@@ -51,9 +51,6 @@ These adapters should not be relied on and will not be supported for future vers
 **getIntents**
  * `getIntents` is now `listIntents`
 
-**getDialogNode**
- * optional `export` parameter removed
-
 **getExamples**
  * `getExamples` is now `listEntities`
 
