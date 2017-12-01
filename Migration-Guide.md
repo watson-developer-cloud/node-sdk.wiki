@@ -314,9 +314,24 @@ Method Name Changes
 **recognizeText**
  * **method is no longer supported**
 
+**Similarity Search Methods**
+ * The similary search beta is closed. The following methods are no longer available:
+   * `createCollection`
+   * `getCollection`
+   * `listCollections`
+   * `deleteCollection`
+   * `addImage`
+   * `listImages`
+   * `getImage`
+   * `deleteImage`
+   * `setImageData`
+   * `getImageData`
+   * `deleteImageData`
+   * `findSimilar`
+
 **classify**
- * parameters `url`, `classifier_ids`, `owners`, and `threshold` encapsulated to new JSON object parameter `parameters`
+ * parameters `url`, `classifier_ids`, `owners`, and `threshold` are now encapsulated in a new JSON parameter `parameters`
 
 **detectFaces**
- * parameter `url` encapsulated in JSON parameter `parameters`
+ * parameter `url` is now encapsulated in a new JSON parameter `parameters`
 
