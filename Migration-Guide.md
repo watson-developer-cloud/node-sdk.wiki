@@ -232,11 +232,14 @@ Method Name Changes
 ## Tone Analyzer
 
 **tone_chat**
- * `tone_chat` is now `toneChat`
+ * `tone_chat` method is now `toneChat`
+ * `utterances` are now a top level parameter
+ * new optional parameter `accept_language`
 
 **tone**
  * required parameter added `content_type`
- * required parameter `text` renamed to `tone_input`
+ * required parameter `text` is now `tone_input`
+ * removed parameter `isHTML`
 
 ## Speech to Text
 
