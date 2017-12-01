@@ -219,12 +219,13 @@ These adapters should not be relied on and will not be supported for future vers
 ## Text to Speech
 
 Method Name Changes
- * `voice` renamed to `getVoice`
- * `voices` renamed to `listVoices`
- * `pronunciation` renamed to `getPronunciation`
- * `createCustomization` renamed to `createVoiceModel`
- * `updateCustomization` renamed to `updateVoiceModel`
- * `getCustomization` renamed to `getVoiceModel`
+ * `voice` is now `getVoice`
+ * `voices` is now `listVoices`
+ * `pronunciation` is now `getPronunciation`
+ * `createCustomization` is now `createVoiceModel`
+ * `updateCustomization` is now `updateVoiceModel`
+ * `getCustomization` is now `getVoiceModel`
+ * `getCustomizations` is now `listVoiceModel`
  * `deleteCustomization` renamed to `deleteVoiceModel`
  * `getWords` renamed to `listWords`
 
