@@ -26,11 +26,11 @@ Services that are **affected** in this release:
 
 Services that are **removed** in this release:
 
- * AlchemyLanguage
- * AlchemyDataNews
+ * Alchemy Language
+ * Alchemy Data News
  * Document Conversion
  * Retrieve and Rank
- * Tradeoff Analysitcs
+ * Tradeoff Analytics
 
 Upon upgrading the SDK, follow the migration guide [here](https://github.com/watson-developer-cloud/node-sdk/wiki/Migration-Guide). 
 
