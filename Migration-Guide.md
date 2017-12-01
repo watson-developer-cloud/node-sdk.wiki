@@ -52,20 +52,19 @@ These adapters should not be relied on and will not be supported for future vers
  * `getIntents` is now `listIntents`
 
 **getExamples**
- * `getExamples` is now `listEntities`
+ * `getExamples` is now `listExamples`
+
+**getEntities**
+ * `getEntities` is now `listEntities`
 
 **getValues**
  * `getValues` is now `listValues`
-
-**getSynonym**
- * optional `export` parameter removed
 
 **getSynonyms**
  * `getSynonyms` is now `listSynonyms`
 
 **getDialogNodes**
  * `getDialogNodes` is now `listDialogNodes`
- * optional `export` parameter removed
 
 **getLogs**
  * `getLogs` is now `listLogs`
@@ -74,49 +73,49 @@ These adapters should not be relied on and will not be supported for future vers
  * `getCounterExamples` is now `listCounterExamples`
 
 **updateIntent**
- * parameter `old_intent` renamed to `intent`
- * parameter `intent` renamed to `new_intent`
- * parameter `description`renamed to `new_description`
- * parameter `examples` renamed to `new_examples`
+ * parameter `old_intent` is now `intent`
+ * parameter `intent` is now `new_intent`
+ * parameter `description` is now `new_description`
+ * parameter `examples` is now `new_examples`
 
 **updateEntity**
- * parameter `old_entity` renamed to `entity`
- * parameter `entity` renamed to `new_entity`
- * parameter `description` renamed to `new_description`
- * parameter `metadata` renamed to `new_metadata`
- * parameter `fuzzy_match` renamed to `new_fuzzy_match`
- * parameter `values` renamed to `new_values`
+ * parameter `old_entity` is now `entity`
+ * parameter `entity` is now `new_entity`
+ * parameter `description` is now `new_description`
+ * parameter `metadata` is now `new_metadata`
+ * parameter `fuzzy_match` is now `new_fuzzy_match`
+ * parameter `values` is now `new_values`
 
 **updateValue**
- * parameter `old_value` renamed to `value`
- * parameter `value` renamed to `new value`
- * parameter `metadata` renamed to `new_metadata`
- * parameter `synonyms` renamed to `new_synonyms`
+ * parameter `old_value` is now `value`
+ * parameter `value` is now `new value`
+ * parameter `metadata` is now `new_metadata`
+ * parameter `synonyms` is now `new_synonyms`
 
 **updateSynonym**
- * parameter `old_synonym` renamed to `synonym`
- * parameter `synonym` renamed to `new_synonym`
+ * parameter `old_synonym` is now `synonym`
+ * parameter `synonym` is now `new_synonym`
 
 **updateDialogNode**
- * parameter `old_dialog_node` renamed to `dialog_node`
- * parameter `dialog_node` renamed to `new_dialog_node`
- * parameter `description` renamed to `new_description`
- * parameter `conditions` renamed to `new_conditions`
- * parameter `parent` renamed to `new_parent`
- * parameter `previous_sibling` renamed to `new_previous_sibling`
- * parameter `output` renamed to `new_output`
- * parameter `context` renamed to `new_context`
- * parameter `metadata` renamed to `new_metadata`
- * parameter `next_step` renamed to `new_next_step`
- * parameter `title` renamed to `new_title`
- * parameter `type` renamed to `new_type`
- * parameter `event_name` renamed to `new_event_name`
- * parameter `variable` renamed to `new_variable`
- * parameter `actions` renamed to `new_action`
+ * parameter `old_dialog_node` is now `dialog_node`
+ * parameter `dialog_node` is now `new_dialog_node`
+ * parameter `description` is now `new_description`
+ * parameter `conditions` is now `new_conditions`
+ * parameter `parent` is now `new_parent`
+ * parameter `previous_sibling` is now `new_previous_sibling`
+ * parameter `output` is now `new_output`
+ * parameter `context` is now `new_context`
+ * parameter `metadata` is now `new_metadata`
+ * parameter `next_step` is now `new_next_step`
+ * parameter `title` is now `new_title`
+ * parameter `type` is now `new_type`
+ * parameter `event_name` is now `new_event_name`
+ * parameter `variable` is now `new_variable`
+ * parameter `actions` is now `new_action`
 
 #### updateCounterExample
- * parameter `old_text` renamed to `text`
- * parameter `text` renamed to `new_text`
+ * parameter `old_text` is now `text`
+ * parameter `text` is now `new_text`
 
 
 ## Discovery
@@ -138,26 +137,44 @@ These adapters should not be relied on and will not be supported for future vers
 
 **createConfiguration**
  * required parameter added `name`
- * parameter `file` removed
- * parameters added `description`, `conversions`, `enrichments`, `normalizations`
+ * optional parameter added `description`
+ * `file` is now decomposed into three top-level parameters, namely, `conversions`, `enrichments`, and `normalizations`.
 
 **updateConfiguration**
  * required parameter added `name`
- * parameter `file` removed
- * parameters added `description`, `conversions`, `enrichments`, `normalizations`
+ * optional parameter added `description`
+ * `file` is now decomposed into three top-level parameters, namely, `conversions`, `enrichments`, and `normalizations`.
 
 **createCollection**
- * parameter `language_code` renamed to `language`
+ * parameter `language_code` is now `language`
 
 **updateCollection**
- * parameter `collection_name` renamed to `name`
- * parameter `language_code` removed
+ * parameter `collection_name` is now `name`
+ * parameter `language_code` is removed
 
 **addDocument**
- * parameter `metadata` renamed to `file_content_type`
+ * new optional parameter `file_content_type`
 
-**query**
- * parameter `collection_id` changed to `collection_ids` which is a string array
+**queryNotices**
+ * new supported method `queryNotices` 
+
+**federatedQueryNotices**
+ * new supported method `federatedQueryNotices`
+
+**federatedQuery**
+ * new supported method `federatedQuery`
+
+**trainingData**
+ * new supported method `addTrainingData`
+ * new supported method `createTrainingExample`
+ * new supported method `deleteAllTrainingData`
+ * new supported method `deleteTrainingData`
+ * new supported method `deleteTrainingExample`
+ * new supported method `getTrainingData`
+ * new supported method `getTrainingExample`
+ * new supported method `listTrainingData`
+ * new supported method `listTrainingExamples`
+ * new supported method `updateTrainingExample`
 
 ## Language Translator
 
