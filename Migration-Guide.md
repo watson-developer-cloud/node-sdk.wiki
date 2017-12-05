@@ -158,6 +158,9 @@ These adapters should not be relied on and will not be supported for future vers
 **addDocument**
  * new optional parameter `file_content_type`
 
+**workspaceStatus**
+ * **method is no longer supported**
+
 **New Supported Methods**
  * new supported method `queryNotices` 
  * new supported method `federatedQueryNotices`
