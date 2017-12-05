@@ -117,6 +117,9 @@ These adapters should not be relied on and will not be supported for future vers
  * parameter `old_text` is now `text`
  * parameter `text` is now `new_text`
 
+**New Supported Methods**
+ * new supported method `listAllLogs` 
+
 
 ## Discovery
 
