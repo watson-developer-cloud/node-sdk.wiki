@@ -113,9 +113,13 @@ These adapters should not be relied on and will not be supported for future vers
  * parameter `variable` is now `new_variable`
  * parameter `actions` is now `new_action`
 
-#### updateCounterExample
+**updateCounterExample**
  * parameter `old_text` is now `text`
  * parameter `text` is now `new_text`
+
+**workspaceStatus**
+ * **method is no longer supported**
+
 
 **New Supported Methods**
  * new supported method `listAllLogs` 
@@ -157,9 +161,6 @@ These adapters should not be relied on and will not be supported for future vers
 
 **addDocument**
  * new optional parameter `file_content_type`
-
-**workspaceStatus**
- * **method is no longer supported**
 
 **New Supported Methods**
  * new supported method `queryNotices` 
