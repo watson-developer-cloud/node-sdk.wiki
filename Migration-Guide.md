@@ -313,9 +313,6 @@ Method Name Changes
 **createSession**
  * parameters added `customization_id`, `acoustic_customization_id`, `customization_weight`
 
-**New Supported Methods**
- * new supported method `recognizeSession`
-
 ## Visual Recognition
 
 **retrainClassifier**
