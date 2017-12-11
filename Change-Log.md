@@ -1,3 +1,8 @@
+v3.0.3
+
+Added support for customization_weight or acoustic_customization_id  in speech-to-text/v1
+
+
 ## Version 3.0
 
 _2017-11-29_
