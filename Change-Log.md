@@ -1,4 +1,4 @@
-[v3.0.3](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.3)
+## [v3.0.3](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.3)
 
 Added support for customization_weight or acoustic_customization_id  in speech-to-text/v1
 
