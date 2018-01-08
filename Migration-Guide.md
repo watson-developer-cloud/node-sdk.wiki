@@ -70,7 +70,7 @@ These adapters should not be relied on and will not be supported for future vers
  * `getLogs` is now `listLogs`
 
 **getCounterExamples**
- * `getCounterExamples` is now `listCounterExamples`
+ * `getCounterExamples` is now `listCounterexamples`
 
 **updateIntent**
  * parameter `old_intent` is now `intent`
