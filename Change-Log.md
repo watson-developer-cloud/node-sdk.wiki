@@ -1,3 +1,8 @@
+## [v3.0.4](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.4)
+ * Fixed bug in visual recognition to correctly use owners parameter
+ * Fixed bug in NLU where environment variables storing credentials were not read when running locally
+ * Dependencies updated to fix security vulnerabilities
+
 ## [v3.0.3](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.3)
 
 * Added support for customization_weight or acoustic_customization_id  in speech-to-text/v1
