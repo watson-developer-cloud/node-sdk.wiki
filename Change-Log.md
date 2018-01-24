@@ -1,3 +1,6 @@
+## [v3.0.5](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.5)
+ * [User-Agent] in header is no longer overwritten but instead appended, this change only affects metrics of this SDK
+
 ## [v3.0.4](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.4)
  * Fixed bug in visual recognition to correctly use owners parameter
  * Fixed bug in NLU where environment variables storing credentials were not read when running locally
