@@ -1,3 +1,8 @@
+## [v3.0.6](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.6)
+ * All .ts files are removed from the npm package
+ * Fixes issue of enforcing our typescript compiler settings when other typescript projects use our package
+ * All instances of ReadableStream changed to NodeJs.ReadableStream, blob type added to /lib/, both changes done to correctly link these types for typescript users
+
 ## [v3.0.5](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.5)
  * [User-Agent] in header is no longer overwritten but instead appended, this change only affects metrics of this SDK
 
