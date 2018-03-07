@@ -3,6 +3,7 @@
 
 Breaking changes:
 
+Speech to text: audio param is now required in recognize
 Deprecated methods:
 - Speech To Text: createSession, deleteSession, getSessionStatus
 
@@ -15,6 +16,7 @@ Regenerates all code
 
 SpeechToText:
 Add audio - audio_resource is a file, not a ByteArray
+transfer-encoding is removed
 
 
 Conversation
