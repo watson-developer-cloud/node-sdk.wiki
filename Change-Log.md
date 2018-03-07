@@ -1,28 +1,27 @@
 ## Version ??
 3/7/18
 
-Breaking changes:
+**Breaking changes:**
 
-Speech to text: audio param is now required in recognize
+Speech to text: audio param is now required in recognize method
 Deprecated methods:
 - Speech To Text: createSession, deleteSession, getSessionStatus
 
-Non Breaking:
+**Non Breaking:**
 Regenerates all code
-- - Methods with exclusively text/plain body parameters now are correct
+-  Methods with exclusively text/plain body parameters now are correct
 
--Fixes linting in build
- - - Adds new linter, tslint for typescript files
+- Fixes linting in build
+   - Adds new linter, tslint for typescript files
 
 SpeechToText:
-Add audio - audio_resource is a file, not a ByteArray
-transfer-encoding is removed
+- Add audio method: audio_resource is a file, not a ByteArray
+- transfer-encoding is removed from recognize method
 
 
 Conversation
-Adds support for:
-- include_audit parameters
-- node_visited_details
+- include_audit parameters are now supported
+- node_visited_details is now supported
 
 Tone Analyzer
 - Adds support for content_language for tone_chat endpoint
