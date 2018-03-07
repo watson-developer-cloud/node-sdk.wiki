@@ -1,3 +1,33 @@
+## Version ??
+3/7/18
+
+Breaking changes:
+
+Deprecated methods:
+- Speech To Text: createSession, deleteSession, getSessionStatus
+
+Non Breaking:
+Regenerates all code
+- - Methods with exclusively text/plain body parameters now are correct
+
+-Fixes linting in build
+ - - Adds new linter, tslint for typescript files
+
+SpeechToText:
+Add audio - audio_resource is a file, not a ByteArray
+
+
+Conversation
+Adds support for:
+- include_audit parameters
+- node_visited_details
+
+Tone Analyzer
+- Adds support for content_language for tone_chat endpoint
+
+Visual Recognition
+- Items in ‘parameters’ are now top level params
+
 ## [v3.0.6](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.6)
  * All .ts files are removed from the npm package
  * Fixes issue of enforcing our typescript compiler settings when other typescript projects use our package
