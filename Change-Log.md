@@ -1,30 +1,34 @@
-## Version 3.0.8
+## Version 3.1.1
+3/8/18
+* Adds warnings to methods with changed names
+* Ensures that new parameters are passed into methods when calling them using the older format used in the adapters.
+
+## Version 3.1.0
 3/7/18
 
-**Breaking changes:**
+### **Breaking changes:**
 
-Speech to text: audio param is now required in recognize method
-Deprecated methods:
-- Speech To Text: createSession, deleteSession, getSessionStatus
+Speech to text
+- param `audio` is now required in recognize method
+- methods `createSession`, `deleteSession`, `getSessionStatus` deprecated
 
-**Non Breaking:**
-Regenerates all code
--  Methods with exclusively text/plain body parameters now are correct
+### **Non Breaking:**
 
+- All code is regenerated to reflect the newest versions of all services
+- Methods with exclusively text/plain body parameters now are correctly generated
 - Fixes linting in build
    - Adds new linter, tslint for typescript files
 
 SpeechToText:
-- Add audio method: audio_resource is a file, not a ByteArray
-- transfer-encoding is removed from recognize method
-
+- `addAudio` method: param `audio_resource` is now type ReadableStream|FileObject|Buffer instead of ByteArray[]
+- `transfer-encoding` is removed from `recognize` method
 
 Conversation
-- include_audit parameters are now supported
-- node_visited_details is now supported
+- `include_audit` parameters are now supported
+- `node_visited_details` is now supported
 
 Tone Analyzer
-- Adds support for content_language for tone_chat endpoint
+- Adds support for `content_language` for `tone_chat` endpoint
 
 Visual Recognition
 - Items in ‘parameters’ are now top level params
