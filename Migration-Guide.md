@@ -1,0 +1,1 @@
+See https://github.com/watson-developer-cloud/node-sdk/wiki/Migration
