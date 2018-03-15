@@ -1,3 +1,7 @@
+## Version 3.2.1
+3/15/18
+* Renames Assistant from v1-generated to v1
+
 ## Version 3.2.0
 3/15/18
 * Adds Assistant Service (Conversation has been renamed to Assistant)
