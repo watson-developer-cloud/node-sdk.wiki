@@ -1,3 +1,7 @@
+## Version 3.2.0
+3/15/18
+* Adds Assistant Service (Conversation has been renamed to Assistant)
+
 ## Version 3.1.1
 3/8/18
 * Adds warnings to methods with changed names
