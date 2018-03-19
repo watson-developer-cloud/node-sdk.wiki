@@ -41,6 +41,9 @@ Tone Analyzer
 Visual Recognition
 - Items in ‘parameters’ are now top level params
 
+## [v3.0.7](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.7)
+ * services use `version` instead of `version_date` and should pass in dates directly such as `'2017-02-27'` instead of calling date constants.
+
 ## [v3.0.6](https://github.com/watson-developer-cloud/node-sdk/releases/tag/v3.0.6)
  * All .ts files are removed from the npm package
  * Fixes issue of enforcing our typescript compiler settings when other typescript projects use our package
