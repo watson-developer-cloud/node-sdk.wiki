@@ -1,4 +1,5 @@
-## Version 3.3.1
+## Version 3.3.0
+4/5/18
 * Visual Recognition
   * New method `getCoreMlModel` adds support for CoreML
   * Breaking: `detectFaces` no longer supports identity information in the response.
