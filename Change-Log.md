@@ -1,3 +1,19 @@
+## Version 3.3.1
+* Visual Recognition
+  * New method `getCoreMlModel` adds support for CoreML
+  * Breaking: `detectFaces` no longer supports identity information in the response.
+    * `name`, `score`, `type_hierarchy` removed from response [Release notes](https://console.bluemix.net/docs/services/visual-recognition/release-notes.html#2april2018)
+
+* Natural Language Classifier
+ * New method 'classifyCollection`
+
+Conversation/Assistant
+ * timestamp parameters `created` and `updated` are optional, not required
+ * `context` parameter is optional in `message`
+
+
+
+
 ## Version 3.2.1
 3/15/18
 * Renames Assistant from v1-generated to v1
