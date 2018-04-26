@@ -1,3 +1,11 @@
+## Version 3.4.0
+4/26/18
+* Support for custom headers https://github.com/watson-developer-cloud/node-sdk#sending-request-headers
+
+* Support for retrieving HTTP response https://github.com/watson-developer-cloud/node-sdk#sending-request-headers
+
+* Support for IAM tokens, which will be supported by services in future releases.
+
 ## Version 3.3.0
 4/5/18
 * Visual Recognition
