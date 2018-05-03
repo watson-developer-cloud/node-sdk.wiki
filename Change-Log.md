@@ -1,3 +1,7 @@
+## Version 3.4.1
+5/3/18
+* Updates dependencies to be compatible with Node v10
+
 ## Version 3.4.0
 4/26/18
 * Support for custom headers https://github.com/watson-developer-cloud/node-sdk#sending-request-headers
