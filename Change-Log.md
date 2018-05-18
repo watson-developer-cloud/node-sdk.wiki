@@ -1,3 +1,6 @@
+## Version 3.4.2
+5/18/18
+
 ## Version 3.4.1
 5/3/18
 * Updates dependencies to be compatible with Node v10
