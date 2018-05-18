@@ -1,5 +1,7 @@
 ## Version 3.4.2
 5/18/18
+* Updates dependencies to remove security vulnerability
+* Adds methods `deleteUserData` to Assistant, Conversation, and Discovery
 
 ## Version 3.4.1
 5/3/18
