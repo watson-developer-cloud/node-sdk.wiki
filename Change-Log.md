@@ -1,4 +1,9 @@
+## Version 3.4.5
+6/4/18
+* Fixes bug for Visual Recognition service that caused authentication errors when reading credentials from VCAP Services or environment files
+
 ## Version 3.4.3
+5/31/18
 * Fixes bug for Visual Recognition service that gave the incorrect URL for CF instances. Old service instances no longer have to specify the URL
 * General IAM authentication URL changed from https://iam.ng.bluemix.net/identity/token to https://iam.bluemix.net/identity/token
 * `deleteUserData()` methods in Speech to Text, Text to Speech, Visual Recognition
