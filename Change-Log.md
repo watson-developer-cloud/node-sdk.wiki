@@ -1,3 +1,7 @@
+## Version 3.5.0
+6/12/18
+* Support for Language Translator V3
+
 ## Version 3.4.5
 6/4/18
 * Fixes bug for Visual Recognition service that caused authentication errors when reading credentials from VCAP Services or environment files
