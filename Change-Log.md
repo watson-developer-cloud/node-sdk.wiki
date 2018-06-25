@@ -1,3 +1,8 @@
+## Version 3.5.1
+6/25/18
+* Fixes bug retrieving Assistant credentials from VCAP services
+* Fixes bug that prevented IAM authentication with Speech to Text websockets
+
 ## Version 3.5.0
 6/12/18
 * Support for Language Translator V3
