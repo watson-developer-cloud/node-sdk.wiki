@@ -1,3 +1,12 @@
+## Version 3.7.0
+7/12/18
+* Operations added for `Credentials` resource (Discovery)
+
+## Version 3.6.0
+7/11/18
+* Support base_model_version parameter in `recognize()` (Speech-to-Text)
+* Authentication service now supports returning IAM tokens
+
 ## Version 3.5.1
 6/25/18
 * Fixes bug retrieving Assistant credentials from VCAP services
